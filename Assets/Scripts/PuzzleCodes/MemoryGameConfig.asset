@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a61531cfec0bdd4990ff6bb75453122, type: 3}
+  m_Name: MemoryGameConfig
+  m_EditorClassIdentifier: 
+  rows: 3
+  cols: 4
+  preGameCountdown: 10
+  revealSeconds: 5
+  targetsPerRound: 030000000400000005000000
+  appearanceMaterials:
+  - {fileID: 2100000, guid: a65ad9b66c26d854ea5cc8854f65c82a, type: 2}
+  - {fileID: 2100000, guid: b8bd7e3d8fc198a4083c44c30f221db2, type: 2}
+  - {fileID: 2100000, guid: e9d267cba4b82af42aef5c136bda986a, type: 2}
+  - {fileID: 2100000, guid: cb127e063d0c06349b571bfe82cfb904, type: 2}
+  - {fileID: 2100000, guid: 3fb55547fd4fced44a285b74107799c0, type: 2}
+  - {fileID: 2100000, guid: ca4e86f0cb4e3094b807d2cced17904a, type: 2}
+  appearanceTextures: []

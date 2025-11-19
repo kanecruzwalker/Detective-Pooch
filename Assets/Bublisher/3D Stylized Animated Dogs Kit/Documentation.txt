@@ -1,0 +1,56 @@
+Welcome to detective pooch. Let me explain
+
+The pooch arrives in the backyard with a world to explore
+
+Puzzles
+
+Puzzle 1 - Count the Objects
+-The Pooch must identify how many of each object are in the backyard to reveal Food Station
+-3 Digit code , one digit for each total each object type
+
+Food Station
+-Where the pooch can get food and water
+-Water is used to fill bird baths puzzle 2 
+-Food is used to give the pooch stamina puzzle 3?
+
+Puzzle 2 - Bird Baths
+-The Pooch fills bird baths to attract birds to hang out
+-The number of birds on each fountain represent a code to be inputed elsewhere
+-3 Digit code, one for each bird bath 
+
+Puzzle 3 - Wack A Mole
+-With the code from puzzle 2 the Pooch unlocks a mini game
+-The player must maintain a streak by jumping on X number of moles in a row
+-Once the player gets a streak a cutscene
+-The moles identify a secret tunnel they will share with the pooch 
+
+How do these files work? 
+
+The Pooch 
+-player.cs
+-promptUI.cs
+-PlayerController.cs
+
+Interactions 
+-IInteractable.cs
+-InteractScanner.cs
+-GrabbableContainer.cs
+-MouthGrabber.cs
+-IGrabbable.cs
+-WaterSourceInteractable.cs
+
+Puzzles
+1 (Count the objects)
+-CountObjectsManager.cs
+-JumpIncrementButton.cs
+
+2 (Bird Baths)
+-BirdBathInteractable.cs
+-BirdAgent.cs
+-BirdFlockController.cs
+-BirdBathVisual.cs
+-BirdBathPuzzleManager.cs
+
+Files Not In Use  
+-BirdBathBirds.cs
+
